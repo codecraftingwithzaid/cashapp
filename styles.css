@@ -95,10 +95,54 @@ h6 {
 .container {
   max-width: 810px;
   width: 100%;
-  padding: 0 1.5rem;
+  padding: 0 0px !important;
   padding-top: 2.5rem;
   flex-direction: column;
   display: flex;
   gap: 2rem;
   margin: 0 auto;
+}
+
+.floating-phone {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  background: var(--cashapp-green);
+  border-radius: 32px;
+  box-shadow: 0 4px 16px rgba(40, 167, 69, 0.15);
+  padding: 8px 16px 8px 8px;
+  text-decoration: none;
+  transition: box-shadow 0.2s;
+}
+
+.floating-phone:hover {
+  box-shadow: 0 8px 24px rgba(40, 167, 69, 0.25);
+}
+
+.floating-phone svg {
+  margin-right: 8px;
+  background: #fff;
+  border-radius: 50%;
+}
+
+.floating-phone-number {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 576px) {
+  .floating-phone {
+    right: 12px;
+    bottom: 12px;
+    padding: 8px 10px 8px 8px;
+  }
+
+  .floating-phone-number {
+    font-size: 0.95rem;
+  }
 }
